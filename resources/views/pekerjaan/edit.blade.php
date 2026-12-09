@@ -292,10 +292,10 @@
                                     </div>
                                 </div>
                                 <div style="display: flex; align-items: center; gap: 10px;">
-                                    <button type="button" onclick="previewBuktiDukung('{{ asset('storage/' . $pekerjaan->file_st) }}', 'Surat Tugas: {{ basename($pekerjaan->file_st) }}')" style="background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; font-weight: 700; border-radius: 6px; padding: 3px 8px; font-size: 11.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
+                                    <button type="button" onclick="previewBuktiDukung('{{ url('/berkas/' . ltrim($pekerjaan->file_st, '/')) }}', 'Surat Tugas: {{ basename($pekerjaan->file_st) }}')" style="background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; font-weight: 700; border-radius: 6px; padding: 3px 8px; font-size: 11.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
                                         <i class="ph-bold ph-eye"></i> Pratinjau
                                     </button>
-                                    <a href="{{ asset('storage/' . $pekerjaan->file_st) }}" download target="_blank" style="color: #64748b; font-weight: 600; text-decoration: underline; font-size: 12px;">
+                                    <a href="{{ url('/berkas/' . ltrim($pekerjaan->file_st, '/')) }}" download target="_blank" style="color: #64748b; font-weight: 600; text-decoration: underline; font-size: 12px;">
                                         Unduh
                                     </a>
                                 </div>

@@ -14,9 +14,9 @@ class SampleKinerjaSeeder extends Seeder
 {
     public function run(): void
     {
-        $pegawai = User::where('email', 'pegawai@bgtk.go.id')->first();
-        $pokjaUser = User::where('email', 'pokja@bgtk.go.id')->first();
-        $katim = User::where('email', 'endang@bgtk.go.id')->first();
+        $pegawai = User::where('email', 'pegawai@bgtk.dki')->first();
+        $pokjaUser = User::where('email', 'pokja@bgtk.dki')->first();
+        $katim = User::where('email', 'endang.kurniawan@bgtk.dki')->first();
 
         if (! $pegawai) {
             return;

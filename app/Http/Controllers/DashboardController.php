@@ -177,6 +177,9 @@ class DashboardController extends Controller
                 break;
         }
 
+        // Pastikan struktur unit kerja & pokja selalu tersedia untuk semua role di dashboard
+        $data['pokjas'] = $data['pokjas'] ?? $this->pokjaWithWorkload();
+
         return view('dashboard.index', $data);
     }
 

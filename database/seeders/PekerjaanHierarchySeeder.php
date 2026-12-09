@@ -13,10 +13,10 @@ class PekerjaanHierarchySeeder extends Seeder
 {
     public function run(): void
     {
-        $katim4 = User::where('email', 'widyatmo@bgtk.go.id')->first();
-        $katim3 = User::where('email', 'endang@bgtk.go.id')->first();
-        $rina = User::where('email', 'pokja@bgtk.go.id')->first();
-        $dedi = User::where('email', 'pegawai@bgtk.go.id')->first();
+        $katim4 = User::where('email', 'widyatmo@bgtk.dki')->first();
+        $katim3 = User::where('email', 'endang.kurniawan@bgtk.dki')->first();
+        $rina = User::where('email', 'pokja@bgtk.dki')->first();
+        $dedi = User::where('email', 'pegawai@bgtk.dki')->first();
         $tim4 = Pokja::where('kode_pokja', 'TIM-04')->first();
         $tim3 = Pokja::where('kode_pokja', 'TIM-03')->first();
 

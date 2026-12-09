@@ -543,7 +543,7 @@
                     buktiHtml = '<div style="margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); display: flex; gap: 8px; flex-wrap: wrap;">';
                     log.bukti_dukung.forEach(b => {
                         if (b.tipe === 'file') {
-                            buktiHtml += `<button type="button" onclick="previewBuktiDukung('/storage/${b.file_path}', '${b.nama_dokumen}')" style="font-size: 11px; font-weight: 700; color: #0284c7; background: #e0f2fe; padding: 3px 8px; border-radius: 6px; border: 1px solid #bae6fd; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;"><i class="ph-bold ph-eye"></i> ${b.nama_dokumen}</button>`;
+                            buktiHtml += `<button type="button" onclick="previewBuktiDukung('/berkas/${b.file_path}', '${b.nama_dokumen}')" style="font-size: 11px; font-weight: 700; color: #0284c7; background: #e0f2fe; padding: 3px 8px; border-radius: 6px; border: 1px solid #bae6fd; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;"><i class="ph-bold ph-eye"></i> ${b.nama_dokumen}</button>`;
                         } else {
                             buktiHtml += `<a href="${b.link_url}" target="_blank" style="font-size: 11px; font-weight: 700; color: #059669; background: #ecfdf5; padding: 3px 8px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;"><i class="ph-bold ph-arrow-square-out"></i> ${b.nama_dokumen || 'Tautan Dokumen'}</a>`;
                         }

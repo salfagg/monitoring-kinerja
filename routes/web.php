@@ -95,4 +95,16 @@ Route::middleware('auth')->group(function () {
         Route::post('pokjas/{pokja}/sync-anggota', [PokjaController::class, 'syncAnggota'])->name('pokjas.sync-anggota');
         Route::resource('pokjas', PokjaController::class);
     });
+
+    // Penyajian file storage/app/public melalui route /berkas (aman di cPanel tanpa bergantung symlink public/storage)
+    Route::get('/berkas/{path}', function (string $path) {
+        $baseDir = realpath(storage_path('app/public'));
+        $fullPath = $baseDir ? realpath($baseDir.DIRECTORY_SEPARATOR.$path) : false;
+
+        if (! $baseDir || ! $fullPath || ! str_starts_with($fullPath, $baseDir.DIRECTORY_SEPARATOR) || ! is_file($fullPath)) {
+            abort(404);
+        }
+
+        return response()->file($fullPath);
+    })->where('path', '.*')->name('berkas.show');
 });

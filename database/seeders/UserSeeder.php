@@ -31,7 +31,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Administrator Sistem',
                 'nip' => '198501012010011001',
-                'email' => 'admin@bgtk.go.id',
+                'email' => 'admin@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'admin',
                 'jabatan' => 'Pranata Komputer Ahli Pertama',
@@ -45,7 +45,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Erfan Agus Munif, S.Pd., M.Pd.',
                 'nip' => '197605152003121002',
-                'email' => 'kabal@bgtk.go.id',
+                'email' => 'kabal@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'kabal',
                 'jabatan' => 'Kepala Balai Guru dan Tenaga Kependidikan Provinsi DKI Jakarta',
@@ -59,7 +59,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dr. Endah Ariani M, M.Pd.',
                 'nip' => '196910232002122007',
-                'email' => 'korjafung@bgtk.go.id',
+                'email' => 'korjafung@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'korjafung',
                 'jabatan' => 'Widyaiswara (Pembina Utama Muda, IV/c)',
@@ -74,7 +74,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dudi Ruhyadi Muharam, S.Si., M.Si.',
                 'nip' => '197712112005011004',
-                'email' => 'kasubag@bgtk.go.id',
+                'email' => 'kasubag@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'kasubag',
                 'jabatan' => 'Kepala Subbagian Umum (Pembina, IV/a)',
@@ -85,7 +85,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Immaculata Heni Herawati, S.Pd.',
                 'nip' => '198712182020122008',
-                'email' => 'heni.herawati@bgtk.go.id',
+                'email' => 'heni.herawati@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'korlayanan',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Muda Tk 1, III/b)',
@@ -96,7 +96,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Okki Ristya Mutasi Ningsih, S.Pd.',
                 'nip' => '199005172022032003',
-                'email' => 'okki.ristya@bgtk.go.id',
+                'email' => 'okki.ristya@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Muda, III/a)',
@@ -106,7 +106,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Novita Dewitri, A.Md.',
                 'nip' => '198605192025212037',
-                'email' => 'novita.dewitri@bgtk.go.id',
+                'email' => 'novita.dewitri@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Pengelola Layanan Operasional (Golongan VII)',
@@ -116,7 +116,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Aviesina Dwi Kurnia, S.IP.',
                 'nip' => null,
-                'email' => 'aviesina.kurnia@bgtk.go.id',
+                'email' => 'aviesina.kurnia@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -126,7 +126,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Adji Prasetya',
                 'nip' => null,
-                'email' => 'adji.prasetya@bgtk.go.id',
+                'email' => 'adji.prasetya@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -136,7 +136,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Agus Sopiyan',
                 'nip' => null,
-                'email' => 'agus.sopiyan@bgtk.go.id',
+                'email' => 'agus.sopiyan@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -147,7 +147,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Noni Lara Sestia, S.Psi.',
                 'nip' => '198905232022032006',
-                'email' => 'noni.sestia@bgtk.go.id',
+                'email' => 'noni.sestia@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Muda, III/a)',
@@ -157,7 +157,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Lia Yulianti, S.Pd.',
                 'nip' => null,
-                'email' => 'lia.yulianti@bgtk.go.id',
+                'email' => 'lia.yulianti@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -167,7 +167,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Annisa Alfiyaturrahmah, S.Psi.',
                 'nip' => null,
-                'email' => 'annisa.alfiyaturrahmah@bgtk.go.id',
+                'email' => 'annisa.alfiyaturrahmah@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -177,7 +177,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Fanny Nur Safitri',
                 'nip' => null,
-                'email' => 'fanny.safitri@bgtk.go.id',
+                'email' => 'fanny.safitri@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -188,7 +188,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Elvira Ratna Sari, S.Pd.',
                 'nip' => '197201052005012001',
-                'email' => 'elvira.sari@bgtk.go.id',
+                'email' => 'elvira.sari@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Tk. I, III/d)',
@@ -198,7 +198,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Rizka Maulidina Asti A, S.M.',
                 'nip' => null,
-                'email' => 'rizka.maulidina@bgtk.go.id',
+                'email' => 'rizka.maulidina@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -208,7 +208,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Fenny Amalia Zahra, S.Pd.',
                 'nip' => null,
-                'email' => 'fenny.zahra@bgtk.go.id',
+                'email' => 'fenny.zahra@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -219,7 +219,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Muhammad Anwar, A.md.Kom',
                 'nip' => '197908242025211035',
-                'email' => 'muhammad.anwar@bgtk.go.id',
+                'email' => 'muhammad.anwar@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Pengelola Layanan Operasional (Golongan VII)',
@@ -229,7 +229,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Eko Wahyu',
                 'nip' => '198210312025211050',
-                'email' => 'eko.wahyu@bgtk.go.id',
+                'email' => 'eko.wahyu@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Operator Layanan Operasional',
@@ -239,7 +239,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Moch Fadrila, S.M.',
                 'nip' => null,
-                'email' => 'moch.fadrila@bgtk.go.id',
+                'email' => 'moch.fadrila@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -249,7 +249,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Haliza Moy',
                 'nip' => null,
-                'email' => 'haliza.moy@bgtk.go.id',
+                'email' => 'haliza.moy@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -259,7 +259,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Gilang Ramadhan, S.Kom.',
                 'nip' => null,
-                'email' => 'gilang.ramadhan@bgtk.go.id',
+                'email' => 'gilang.ramadhan@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -269,7 +269,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Ilun Raafi Septian, S.Kom.',
                 'nip' => null,
-                'email' => 'ilun.septian@bgtk.go.id',
+                'email' => 'ilun.septian@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -279,7 +279,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Anggi Amalia, S.T.',
                 'nip' => null,
-                'email' => 'anggi.amalia@bgtk.go.id',
+                'email' => 'anggi.amalia@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -289,7 +289,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Widaningsih',
                 'nip' => null,
-                'email' => 'widaningsih@bgtk.go.id',
+                'email' => 'widaningsih@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -299,7 +299,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Zakaria',
                 'nip' => null,
-                'email' => 'zakaria@bgtk.go.id',
+                'email' => 'zakaria@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -309,7 +309,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Achmad Faisal',
                 'nip' => null,
-                'email' => 'achmad.faisal@bgtk.go.id',
+                'email' => 'achmad.faisal@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -319,7 +319,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Amir Hamzah',
                 'nip' => null,
-                'email' => 'amir.hamzah@bgtk.go.id',
+                'email' => 'amir.hamzah@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -333,7 +333,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dr. Widiatmoko',
                 'nip' => '197009212002121005',
-                'email' => 'widiatmoko@bgtk.go.id',
+                'email' => 'widiatmoko@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'katim',
                 'jabatan' => 'Widyaiswara (Pembina Utama Muda, IV/c)',
@@ -343,7 +343,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dwi Yoga Peny Hadyanti, S.Pd., M.Pd.',
                 'nip' => '197001082002122001',
-                'email' => 'dwiyoga.hadyanti@bgtk.go.id',
+                'email' => 'dwiyoga.hadyanti@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Utama Muda, IV/c)',
@@ -353,7 +353,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Drs. Taufik Nugroho, M.Hum.',
                 'nip' => '196710292002121001',
-                'email' => 'taufik.nugroho@bgtk.go.id',
+                'email' => 'taufik.nugroho@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Utama Muda, IV/c)',
@@ -363,7 +363,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dr. Virgo Rita Furyani, M.Ed.',
                 'nip' => '197409122000122002',
-                'email' => 'virgo.furyani@bgtk.go.id',
+                'email' => 'virgo.furyani@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Penata Tk. I, III/d)',
@@ -373,7 +373,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Gunawan Widiyanto, M.Hum.',
                 'nip' => '197112132002121001',
-                'email' => 'gunawan.widiyanto@bgtk.go.id',
+                'email' => 'gunawan.widiyanto@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Tk. I, IV/b)',
@@ -387,7 +387,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dr. Ahmad Ghozi',
                 'nip' => '197305022002121004',
-                'email' => 'ahmad.ghozy@bgtk.go.id',
+                'email' => 'ahmad.ghozy@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'katim',
                 'jabatan' => 'Widyaiswara (Pembina Tk. I, IV/b)',
@@ -397,7 +397,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dwi Hadi Mulyaningsih, S.S., M.Pd.',
                 'nip' => '198401302006042001',
-                'email' => 'dwihadi.mulyaningsih@bgtk.go.id',
+                'email' => 'dwihadi.mulyaningsih@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Penata, III/c)',
@@ -407,7 +407,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Anita Priyatmi, S.Pd., M.Ed.',
                 'nip' => '197604182005012002',
-                'email' => 'anita.priyatmi@bgtk.go.id',
+                'email' => 'anita.priyatmi@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina, IV/a)',
@@ -417,7 +417,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Triana Utary, S.Psi, M.Si.',
                 'nip' => '198403172010032001',
-                'email' => 'triana.utary@bgtk.go.id',
+                'email' => 'triana.utary@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata, III/c)',
@@ -431,7 +431,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Endang Kurniawan, M.Pd.',
                 'nip' => '197412072002121005',
-                'email' => 'endang@bgtk.go.id',
+                'email' => 'endang@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'katim',
                 'jabatan' => 'Widyaiswara (Pembina Utama Muda, IV/c)',
@@ -441,7 +441,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Lia Herawaty, S.Pd., M.Pd.',
                 'nip' => '197703242002122001',
-                'email' => 'lia.herawaty@bgtk.go.id',
+                'email' => 'lia.herawaty@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Tk. I, IV/b)',
@@ -451,7 +451,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Siti Nurhayati, S.Pd., M.Pd.',
                 'nip' => '197407252002122001',
-                'email' => 'siti.nurhayati@bgtk.go.id',
+                'email' => 'siti.nurhayati@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Tk. I, IV/b)',
@@ -461,7 +461,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Wahyuningrum, S.Pd., M.Pd.',
                 'nip' => '197106252005012002',
-                'email' => 'wahyuningrum@bgtk.go.id',
+                'email' => 'wahyuningrum@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Pembina Tk. I, IV/b)',
@@ -471,7 +471,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Pininto Sarwendah, S.S., M.A.',
                 'nip' => '197207302005012001',
-                'email' => 'pininto.sarwendah@bgtk.go.id',
+                'email' => 'pininto.sarwendah@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Penata Tk. I, III/d)',
@@ -485,7 +485,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Widyatmo, M.Pd.',
                 'nip' => '197209042003121001',
-                'email' => 'widyatmo@bgtk.go.id',
+                'email' => 'widyatmo@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'katim',
                 'jabatan' => 'Pengembang Teknologi Pembelajaran Ahli Muda (Pembina, IV/a)',
@@ -495,7 +495,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Ati Rosidah, S.Ag., M.Pd.',
                 'nip' => '197410052002122001',
-                'email' => 'ati.rosidah@bgtk.go.id',
+                'email' => 'ati.rosidah@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Pengembang Teknologi Pembelajaran Ahli Muda (Penata Tk. I, III/d)',
@@ -505,7 +505,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Desramanita Ayuning B., S.Psi',
                 'nip' => '199612292022032023',
-                'email' => 'desramanita.ayuning@bgtk.go.id',
+                'email' => 'desramanita.ayuning@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Muda, III/a)',
@@ -515,7 +515,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Bagus Aji Saputro, S.T.',
                 'nip' => '199705132022031009',
-                'email' => 'bagusaji.saputro@bgtk.go.id',
+                'email' => 'bagusaji.saputro@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Penata Muda, III/a)',
@@ -525,7 +525,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Kurnia Yulianto',
                 'nip' => null,
-                'email' => 'kurnia.yulianto@bgtk.go.id',
+                'email' => 'kurnia.yulianto@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -539,7 +539,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Ikrar Triardhana, S.E., M.Si',
                 'nip' => '197701022002121002',
-                'email' => 'ikrar@bgtk.go.id',
+                'email' => 'ikrar@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'katim',
                 'jabatan' => 'Arsiparis Muda (Pembina, IV/a)',
@@ -549,7 +549,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Dwi Puspitasari, S.Pd., M.Pd.',
                 'nip' => '197905142005012002',
-                'email' => 'dwi.puspitasari@bgtk.go.id',
+                'email' => 'dwi.puspitasari@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Penata Tk. I, III/d)',
@@ -559,7 +559,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Mulyawarni, S.S., M.Pd.',
                 'nip' => '198303032008012012',
-                'email' => 'mulyawarni@bgtk.go.id',
+                'email' => 'mulyawarni@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Widyaiswara (Penata Tk. I, III/d)',
@@ -569,7 +569,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Muhammad Faisal, S.E., M.Si.',
                 'nip' => '198304082008121002',
-                'email' => 'muhammad.faisal@bgtk.go.id',
+                'email' => 'muhammad.faisal@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Penelaah Teknis Kebijakan (Pembina, IV/a)',
@@ -579,7 +579,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Iin Sodikin',
                 'nip' => null,
-                'email' => 'iin.sodikin@bgtk.go.id',
+                'email' => 'iin.sodikin@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Tenaga Alih Daya',
@@ -593,7 +593,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Pegawai Pelaksana BGTK (Akun Demo)',
                 'nip' => '199511102020121005',
-                'email' => 'pegawai@bgtk.go.id',
+                'email' => 'pegawai@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Pelaksana Tugas',
@@ -603,7 +603,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Verifikator Tim Kerja (Akun Demo)',
                 'nip' => '199004252015032004',
-                'email' => 'pokja@bgtk.go.id',
+                'email' => 'pokja@bgtk.dki',
                 'password' => $defaultPassword,
                 'role' => 'pegawai',
                 'jabatan' => 'Verifikator Pelaporan',
@@ -620,27 +620,27 @@ class UserSeeder extends Seeder
         }
 
         // Tautkan Katim pada masing-masing Tim Kerja resmi
-        $widiatmoko = User::where('email', 'widiatmoko@bgtk.go.id')->first();
+        $widiatmoko = User::where('email', 'widiatmoko@bgtk.dki')->first();
         if ($tim1 && $widiatmoko) {
             $tim1->update(['katim_id' => $widiatmoko->id]);
         }
 
-        $ghozy = User::where('email', 'ahmad.ghozy@bgtk.go.id')->first();
+        $ghozy = User::where('email', 'ahmad.ghozy@bgtk.dki')->first();
         if ($tim2 && $ghozy) {
             $tim2->update(['katim_id' => $ghozy->id]);
         }
 
-        $endang = User::where('email', 'endang@bgtk.go.id')->first();
+        $endang = User::where('email', 'endang@bgtk.dki')->first();
         if ($tim3 && $endang) {
             $tim3->update(['katim_id' => $endang->id]);
         }
 
-        $widyatmo = User::where('email', 'widyatmo@bgtk.go.id')->first();
+        $widyatmo = User::where('email', 'widyatmo@bgtk.dki')->first();
         if ($tim4 && $widyatmo) {
             $tim4->update(['katim_id' => $widyatmo->id]);
         }
 
-        $ikrar = User::where('email', 'ikrar@bgtk.go.id')->first();
+        $ikrar = User::where('email', 'ikrar@bgtk.dki')->first();
         if ($tim5 && $ikrar) {
             $tim5->update(['katim_id' => $ikrar->id]);
         }

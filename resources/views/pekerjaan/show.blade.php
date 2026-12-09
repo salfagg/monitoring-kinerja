@@ -145,7 +145,7 @@
                 </div>
                 @if($pekerjaan->file_st)
                     <button type="button" 
-                            onclick="previewBuktiDukung('{{ Storage::url($pekerjaan->file_st) }}', 'Surat Tugas {{ $pekerjaan->nomor_st ?? $pekerjaan->kode_tampilan }}')" 
+                            onclick="previewBuktiDukung('{{ url('/berkas/' . ltrim($pekerjaan->file_st, '/')) }}', 'Surat Tugas {{ $pekerjaan->nomor_st ?? $pekerjaan->kode_tampilan }}')" 
                             class="btn-action-primary" 
                             style="background: #2563eb; display: inline-flex; align-items: center; gap: 6px;">
                         <i class="ph-bold ph-eye"></i>
@@ -457,7 +457,7 @@
                                 <td>
                                     @if($r->file_bukti)
                                         <button type="button" 
-                                                onclick="previewBuktiDukung('{{ asset('storage/' . $r->file_bukti) }}', '{{ basename($r->file_bukti) }}')" 
+                                                onclick="previewBuktiDukung('{{ url('/berkas/' . ltrim($r->file_bukti, '/')) }}', '{{ basename($r->file_bukti) }}')" 
                                                 class="btn-action-outline" 
                                                 style="padding: 4px 8px; font-size: 11.5px; display: inline-flex; align-items: center; gap: 4px; color: #0284c7; border-color: #bae6fd; background: #f0f9ff;"
                                                 title="Pratinjau File Bukti Dukung">

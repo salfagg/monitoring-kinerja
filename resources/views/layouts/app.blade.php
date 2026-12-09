@@ -27,7 +27,7 @@
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     
     <!-- Custom Modern Stylesheet -->
-    <link rel="stylesheet" href="{{ asset('css/tanjidor-theme.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/tanjidor-theme.css') }}?v={{ filemtime(public_path('css/tanjidor-theme.css')) }}">
     @yield('styles')
 </head>
 <body class="{{ session('login_transition') ? 'has-login-reveal' : '' }}">

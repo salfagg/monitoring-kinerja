@@ -128,7 +128,7 @@ class DashboardMetricService
                         'kendala' => $r->kendala,
                         'tindak_lanjut' => $r->tindak_lanjut,
                         'catatan_penolakan' => $r->catatan_penolakan,
-                        'file_bukti' => $r->file_bukti ? asset('storage/'.$r->file_bukti) : null,
+                        'file_bukti' => $r->file_bukti ? url('/berkas/'.ltrim($r->file_bukti, '/')) : null,
                         'file_name' => $r->file_bukti ? basename($r->file_bukti) : null,
                         'link_bukti' => $r->link_bukti,
                     ];

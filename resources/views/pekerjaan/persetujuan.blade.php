@@ -209,7 +209,7 @@
                                     <td>
                                         @if($item->file_bukti)
                                             <button type="button" 
-                                                    onclick="previewBuktiDukung('{{ asset('storage/' . $item->file_bukti) }}', '{{ basename($item->file_bukti) }}')" 
+                                                    onclick="previewBuktiDukung('{{ url('/berkas/' . ltrim($item->file_bukti, '/')) }}', '{{ basename($item->file_bukti) }}')" 
                                                     class="btn-action-outline" 
                                                     style="padding: 4px 8px; font-size: 11.5px; display: inline-flex; align-items: center; gap: 4px; color: #0284c7; border-color: #bae6fd; background: #f0f9ff;"
                                                     title="Pratinjau File Bukti Dukung">

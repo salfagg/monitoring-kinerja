@@ -4,7 +4,7 @@
 @section('page-title', 'Kelola Master Pokja & Struktur Unit Kerja')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('css/master-data.css') }}">
+<link rel="stylesheet" href="{{ asset('css/master-data.css') }}?v={{ filemtime(public_path('css/master-data.css')) }}">
 @endsection
 
 @section('content')
@@ -535,6 +535,9 @@
     function openDetailModal(pokjaId) {
         const modal = document.getElementById('detailModal_' + pokjaId);
         if (modal) {
+            if (modal.parentElement !== document.body) {
+                document.body.appendChild(modal);
+            }
             modal.classList.add('is-open');
             document.body.style.overflow = 'hidden';
         }
@@ -558,6 +561,9 @@
     function openManageMembersModal(pokjaId) {
         const modal = document.getElementById('manageMembersModal_' + pokjaId);
         if (modal) {
+            if (modal.parentElement !== document.body) {
+                document.body.appendChild(modal);
+            }
             modal.classList.add('is-open');
             document.body.style.overflow = 'hidden';
         }
