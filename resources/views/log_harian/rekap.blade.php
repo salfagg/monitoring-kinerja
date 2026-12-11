@@ -141,7 +141,7 @@
                                         <div style="color: #0b4a82;"><strong>Tugas:</strong> [{{ $log->pekerjaan->kode_tampilan }}] {{ Str::limit($log->pekerjaan->judul, 28) }}</div>
                                     @endif
                                     @if($log->skpTahunan)
-                                        <div style="color: #6f45bd;"><strong>SKP:</strong> {{ Str::limit($log->skpTahunan->rencana_hasil_kerja, 28) }}</div>
+                                        <div style="color: #6f45bd;"><strong>SKP:</strong> {{ Str::limit($log->skpTahunan->rencana_kinerja, 28) }}</div>
                                     @endif
                                     @if(!$log->pekerjaan && !$log->skpTahunan)
                                         <span style="color: #94a3b8;">Umum</span>

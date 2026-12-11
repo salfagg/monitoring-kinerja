@@ -176,7 +176,7 @@ class LogHarianService
                     $volumeList[] = $p.$log->volume_capaian;
                     $satuanList[] = $p.$log->satuan;
                     $pekerjaanList[] = $p.($log->pekerjaan?->judul ?? '-');
-                    $skpList[] = $p.($log->skpTahunan?->rencana_hasil_kerja ?? '-');
+                    $skpList[] = $p.($log->skpTahunan?->rencana_kinerja ?? '-');
                     $statusList[] = $p.$log->status_label;
                     $buktiList[] = $p.$buktiText;
                     $catatanList[] = $p.($log->catatan_katim ?? ($log->catatan_pokja ?? '-'));

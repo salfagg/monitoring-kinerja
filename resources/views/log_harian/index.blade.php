@@ -373,7 +373,7 @@
                             <option value="">-- Tanpa Rujukan SKP Tertentu --</option>
                             @foreach($skpList as $skp)
                                 <option value="{{ $skp->id }}">
-                                    [{{ $skp->kode_rhk }}] {{ Str::limit($skp->rencana_hasil_kerja, 65) }}
+                                    [{{ $skp->tahun }}] {{ Str::limit($skp->rencana_kinerja, 65) }}
                                 </option>
                             @endforeach
                         </select>
@@ -534,7 +534,7 @@
                     refBadge += `<div style="font-size: 11px; color: var(--primary); font-weight: 700; margin-top: 4px;"><i class="ph-bold ph-briefcase"></i> Tugas: [${log.pekerjaan.kode_tampilan || 'TUGAS'}] ${log.pekerjaan.judul}</div>`;
                 }
                 if (log.skp_tahunan) {
-                    refBadge += `<div style="font-size: 11px; color: #6f45bd; font-weight: 700; margin-top: 2px;"><i class="ph-bold ph-target"></i> SKP: ${log.skp_tahunan.rencana_hasil_kerja}</div>`;
+                    refBadge += `<div style="font-size: 11px; color: #6f45bd; font-weight: 700; margin-top: 2px;"><i class="ph-bold ph-target"></i> SKP: ${log.skp_tahunan.rencana_kinerja || '-'}</div>`;
                 }
 
                 // Bukti Dukung
